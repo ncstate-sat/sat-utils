@@ -95,7 +95,7 @@ filelock==4.1.0
     # via
     #   python-discovery
     #   virtualenv
-flit==3.12.0
+flit==4.2.0
     # via sat-utils (pyproject.toml)
 flit-core==4.2.0
     # via flit
